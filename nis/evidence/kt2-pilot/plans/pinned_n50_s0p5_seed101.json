@@ -1,0 +1,245 @@
+{
+  "run_id": "pinned_n50_s0p5_seed101",
+  "method": "joint",
+  "solver_status": "optimal",
+  "plan": [
+    {
+      "job_id": "job_000",
+      "offering_id": "A/central/cpu4",
+      "cost_usd": "0.374046"
+    },
+    {
+      "job_id": "job_001",
+      "offering_id": "B/west/cpu4",
+      "cost_usd": "0.280621"
+    },
+    {
+      "job_id": "job_002",
+      "offering_id": "C/east/cpu2",
+      "cost_usd": "0.093861"
+    },
+    {
+      "job_id": "job_004",
+      "offering_id": "A/central/cpu8",
+      "cost_usd": "0.1972455"
+    },
+    {
+      "job_id": "job_005",
+      "offering_id": "B/east/cpu8",
+      "cost_usd": "0.703062"
+    },
+    {
+      "job_id": "job_006",
+      "offering_id": "A/west/cpu8",
+      "cost_usd": "0.499562"
+    },
+    {
+      "job_id": "job_007",
+      "offering_id": "C/east/cpu2",
+      "cost_usd": "0.093861"
+    },
+    {
+      "job_id": "job_008",
+      "offering_id": "A/central/cpu2",
+      "cost_usd": "0.084189"
+    },
+    {
+      "job_id": "job_009",
+      "offering_id": "B/east/cpu2",
+      "cost_usd": "0.075616"
+    },
+    {
+      "job_id": "job_010",
+      "offering_id": "A/west/cpu8",
+      "cost_usd": "0.2497810"
+    },
+    {
+      "job_id": "job_011",
+      "offering_id": "B/east/cpu8",
+      "cost_usd": "0.703062"
+    },
+    {
+      "job_id": "job_013",
+      "offering_id": "C/east/cpu8",
+      "cost_usd": "0.1857020"
+    },
+    {
+      "job_id": "job_014",
+      "offering_id": "C/east/cpu8",
+      "cost_usd": "0.371404"
+    },
+    {
+      "job_id": "job_015",
+      "offering_id": "A/east/cpu4",
+      "cost_usd": "0.154522"
+    },
+    {
+      "job_id": "job_016",
+      "offering_id": "A/west/cpu8",
+      "cost_usd": "0.999124"
+    },
+    {
+      "job_id": "job_018",
+      "offering_id": "C/east/cpu2",
+      "cost_usd": "0.187722"
+    },
+    {
+      "job_id": "job_019",
+      "offering_id": "B/central/cpu8",
+      "cost_usd": "0.2120175"
+    },
+    {
+      "job_id": "job_020",
+      "offering_id": "A/east/cpu4",
+      "cost_usd": "0.309044"
+    },
+    {
+      "job_id": "job_021",
+      "offering_id": "A/central/cpu8",
+      "cost_usd": "0.1972455"
+    },
+    {
+      "job_id": "job_022",
+      "offering_id": "B/east/cpu8",
+      "cost_usd": "0.351531"
+    },
+    {
+      "job_id": "job_023",
+      "offering_id": "B/east/cpu2",
+      "cost_usd": "0.0378080"
+    },
+    {
+      "job_id": "job_024",
+      "offering_id": "B/east/cpu4",
+      "cost_usd": "0.299376"
+    },
+    {
+      "job_id": "job_025",
+      "offering_id": "A/east/cpu2",
+      "cost_usd": "0.151296"
+    },
+    {
+      "job_id": "job_026",
+      "offering_id": "C/east/cpu2",
+      "cost_usd": "0.187722"
+    },
+    {
+      "job_id": "job_027",
+      "offering_id": "B/east/cpu2",
+      "cost_usd": "0.0378080"
+    },
+    {
+      "job_id": "job_028",
+      "offering_id": "B/west/cpu4",
+      "cost_usd": "0.1403105"
+    },
+    {
+      "job_id": "job_029",
+      "offering_id": "A/west/cpu4",
+      "cost_usd": "0.436326"
+    },
+    {
+      "job_id": "job_030",
+      "offering_id": "B/east/cpu4",
+      "cost_usd": "0.299376"
+    },
+    {
+      "job_id": "job_032",
+      "offering_id": "B/west/cpu4",
+      "cost_usd": "0.561242"
+    },
+    {
+      "job_id": "job_033",
+      "offering_id": "A/east/cpu4",
+      "cost_usd": "0.154522"
+    },
+    {
+      "job_id": "job_034",
+      "offering_id": "B/central/cpu8",
+      "cost_usd": "0.2120175"
+    },
+    {
+      "job_id": "job_035",
+      "offering_id": "A/east/cpu8",
+      "cost_usd": "0.304261"
+    },
+    {
+      "job_id": "job_036",
+      "offering_id": "A/east/cpu2",
+      "cost_usd": "0.151296"
+    },
+    {
+      "job_id": "job_037",
+      "offering_id": "A/east/cpu2",
+      "cost_usd": "0.151296"
+    },
+    {
+      "job_id": "job_038",
+      "offering_id": "A/central/cpu2",
+      "cost_usd": "0.0420945"
+    },
+    {
+      "job_id": "job_039",
+      "offering_id": "C/east/cpu2",
+      "cost_usd": "0.093861"
+    },
+    {
+      "job_id": "job_040",
+      "offering_id": "C/west/cpu4",
+      "cost_usd": "0.1478405"
+    },
+    {
+      "job_id": "job_041",
+      "offering_id": "A/central/cpu2",
+      "cost_usd": "0.0420945"
+    },
+    {
+      "job_id": "job_042",
+      "offering_id": "B/east/cpu8",
+      "cost_usd": "0.703062"
+    },
+    {
+      "job_id": "job_043",
+      "offering_id": "B/central/cpu2",
+      "cost_usd": "0.0479140"
+    },
+    {
+      "job_id": "job_044",
+      "offering_id": "A/east/cpu8",
+      "cost_usd": "0.1521305"
+    },
+    {
+      "job_id": "job_045",
+      "offering_id": "B/west/cpu2",
+      "cost_usd": "0.137532"
+    },
+    {
+      "job_id": "job_046",
+      "offering_id": "C/west/cpu8",
+      "cost_usd": "0.637849"
+    },
+    {
+      "job_id": "job_047",
+      "offering_id": "A/central/cpu4",
+      "cost_usd": "0.374046"
+    },
+    {
+      "job_id": "job_048",
+      "offering_id": "A/west/cpu2",
+      "cost_usd": "0.125337"
+    },
+    {
+      "job_id": "job_049",
+      "offering_id": "B/west/cpu8",
+      "cost_usd": "0.939784"
+    }
+  ],
+  "metrics": {
+    "placed": 46,
+    "total_jobs": 50,
+    "placement_rate": 0.92,
+    "complete": false,
+    "cost_usd": "12.8914205"
+  },
+  "validation_errors": []
+}

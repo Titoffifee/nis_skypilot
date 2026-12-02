@@ -1,0 +1,1289 @@
+{
+  "offerings": [
+    {
+      "id": "A/east/cpu2",
+      "provider": "A",
+      "region": "east",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.075648",
+      "capacity": 3
+    },
+    {
+      "id": "A/east/cpu4",
+      "provider": "A",
+      "region": "east",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.154522",
+      "capacity": 3
+    },
+    {
+      "id": "A/east/cpu8",
+      "provider": "A",
+      "region": "east",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.304261",
+      "capacity": 2
+    },
+    {
+      "id": "A/central/cpu2",
+      "provider": "A",
+      "region": "central",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.084189",
+      "capacity": 6
+    },
+    {
+      "id": "A/central/cpu4",
+      "provider": "A",
+      "region": "central",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.187023",
+      "capacity": 4
+    },
+    {
+      "id": "A/central/cpu8",
+      "provider": "A",
+      "region": "central",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.394491",
+      "capacity": 2
+    },
+    {
+      "id": "A/west/cpu2",
+      "provider": "A",
+      "region": "west",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.125337",
+      "capacity": 5
+    },
+    {
+      "id": "A/west/cpu4",
+      "provider": "A",
+      "region": "west",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.218163",
+      "capacity": 4
+    },
+    {
+      "id": "A/west/cpu8",
+      "provider": "A",
+      "region": "west",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.499562",
+      "capacity": 3
+    },
+    {
+      "id": "B/east/cpu2",
+      "provider": "B",
+      "region": "east",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.075616",
+      "capacity": 3
+    },
+    {
+      "id": "B/east/cpu4",
+      "provider": "B",
+      "region": "east",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.149688",
+      "capacity": 4
+    },
+    {
+      "id": "B/east/cpu8",
+      "provider": "B",
+      "region": "east",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.351531",
+      "capacity": 4
+    },
+    {
+      "id": "B/central/cpu2",
+      "provider": "B",
+      "region": "central",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.095828",
+      "capacity": 6
+    },
+    {
+      "id": "B/central/cpu4",
+      "provider": "B",
+      "region": "central",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.214658",
+      "capacity": 4
+    },
+    {
+      "id": "B/central/cpu8",
+      "provider": "B",
+      "region": "central",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.424035",
+      "capacity": 4
+    },
+    {
+      "id": "B/west/cpu2",
+      "provider": "B",
+      "region": "west",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.137532",
+      "capacity": 2
+    },
+    {
+      "id": "B/west/cpu4",
+      "provider": "B",
+      "region": "west",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.280621",
+      "capacity": 3
+    },
+    {
+      "id": "B/west/cpu8",
+      "provider": "B",
+      "region": "west",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.469892",
+      "capacity": 4
+    },
+    {
+      "id": "C/east/cpu2",
+      "provider": "C",
+      "region": "east",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.093861",
+      "capacity": 5
+    },
+    {
+      "id": "C/east/cpu4",
+      "provider": "C",
+      "region": "east",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.187158",
+      "capacity": 6
+    },
+    {
+      "id": "C/east/cpu8",
+      "provider": "C",
+      "region": "east",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.371404",
+      "capacity": 3
+    },
+    {
+      "id": "C/central/cpu2",
+      "provider": "C",
+      "region": "central",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.112229",
+      "capacity": 4
+    },
+    {
+      "id": "C/central/cpu4",
+      "provider": "C",
+      "region": "central",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.233792",
+      "capacity": 7
+    },
+    {
+      "id": "C/central/cpu8",
+      "provider": "C",
+      "region": "central",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.476968",
+      "capacity": 6
+    },
+    {
+      "id": "C/west/cpu2",
+      "provider": "C",
+      "region": "west",
+      "instance_type": "cpu2",
+      "cpus": 2,
+      "price_usd_h": "0.170756",
+      "capacity": 6
+    },
+    {
+      "id": "C/west/cpu4",
+      "provider": "C",
+      "region": "west",
+      "instance_type": "cpu4",
+      "cpus": 4,
+      "price_usd_h": "0.295681",
+      "capacity": 3
+    },
+    {
+      "id": "C/west/cpu8",
+      "provider": "C",
+      "region": "west",
+      "instance_type": "cpu8",
+      "cpus": 8,
+      "price_usd_h": "0.637849",
+      "capacity": 2
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job_000",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "central"
+        ]
+      ]
+    },
+    {
+      "id": "job_001",
+      "required_cpus": 4,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_002",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_003",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_004",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "central"
+        ]
+      ]
+    },
+    {
+      "id": "job_005",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_006",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_007",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_008",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_009",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_010",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_011",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_012",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_013",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_014",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_015",
+      "required_cpus": 4,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_016",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_017",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_018",
+      "required_cpus": 2,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_019",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_020",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_021",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "central"
+        ]
+      ]
+    },
+    {
+      "id": "job_022",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_023",
+      "required_cpus": 2,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_024",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_025",
+      "required_cpus": 2,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_026",
+      "required_cpus": 2,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_027",
+      "required_cpus": 2,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_028",
+      "required_cpus": 4,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_029",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_030",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_031",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_032",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_033",
+      "required_cpus": 4,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_034",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_035",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_036",
+      "required_cpus": 2,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_037",
+      "required_cpus": 2,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_038",
+      "required_cpus": 2,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_039",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_040",
+      "required_cpus": 4,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_041",
+      "required_cpus": 2,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_042",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ],
+        [
+          "A",
+          "central"
+        ],
+        [
+          "A",
+          "west"
+        ],
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ],
+        [
+          "C",
+          "east"
+        ],
+        [
+          "C",
+          "central"
+        ],
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_043",
+      "required_cpus": 2,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "B",
+          "east"
+        ],
+        [
+          "B",
+          "central"
+        ],
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_044",
+      "required_cpus": 8,
+      "duration_h": "0.5",
+      "deadline_h": "0.5",
+      "allowed_locations": [
+        [
+          "A",
+          "east"
+        ]
+      ]
+    },
+    {
+      "id": "job_045",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "B",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_046",
+      "required_cpus": 8,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "C",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_047",
+      "required_cpus": 4,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "A",
+          "central"
+        ]
+      ]
+    },
+    {
+      "id": "job_048",
+      "required_cpus": 2,
+      "duration_h": "1",
+      "deadline_h": "1",
+      "allowed_locations": [
+        [
+          "A",
+          "west"
+        ]
+      ]
+    },
+    {
+      "id": "job_049",
+      "required_cpus": 8,
+      "duration_h": "2",
+      "deadline_h": "2",
+      "allowed_locations": [
+        [
+          "B",
+          "west"
+        ]
+      ]
+    }
+  ]
+}

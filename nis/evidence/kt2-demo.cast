@@ -1,0 +1,5 @@
+{"version": 2, "width": 120, "height": 30, "timestamp": 1796232855, "title": "КТ-2: запуск примера"}
+[0.0, "o", "$ make demo\r\n"]
+[1.233317, "o", "Run: passed; solver: optimal\r\nPlaced: 6/6; cost: 9.90 USD\r\n"]
+[1.233348, "o", "Optimality proven by solver: True\r\n  flexible_short -> B/west/small: 1.00\r\n  pinned_a -> A/east/small: 1.40\r\n  pinned_a_large -> A/east/large: 1.20\r\n  pinned_b -> B/west/small: 1.00\r\n  pinned_b_large -> B/west/large: 3.20\r\n  flexible_long -> A/east/small: 2.10\r\nConstraints: True; objective: True\r\nEnumeration: True\r\nReport: nis/evidence/kt2-saved-run.json\r\n"]
+[1.456709, "o", "Exit code: 0\r\n"]
