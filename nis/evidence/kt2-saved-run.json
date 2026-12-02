@@ -1,0 +1,191 @@
+{
+  "environment": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "python": "3.12.3",
+    "packages": {
+      "skypilot": "1.0.0.dev0",
+      "pulp": "3.3.0",
+      "networkx": "3.7"
+    }
+  },
+  "input": {
+    "offerings": [
+      {
+        "id": "A/east/small",
+        "provider": "A",
+        "region": "east",
+        "instance_type": "small",
+        "cpus": 4,
+        "price_usd_h": "0.70",
+        "capacity": 2
+      },
+      {
+        "id": "A/east/large",
+        "provider": "A",
+        "region": "east",
+        "instance_type": "large",
+        "cpus": 8,
+        "price_usd_h": "1.20",
+        "capacity": 1
+      },
+      {
+        "id": "B/west/small",
+        "provider": "B",
+        "region": "west",
+        "instance_type": "small",
+        "cpus": 4,
+        "price_usd_h": "1.00",
+        "capacity": 2
+      },
+      {
+        "id": "B/west/large",
+        "provider": "B",
+        "region": "west",
+        "instance_type": "large",
+        "cpus": 8,
+        "price_usd_h": "1.60",
+        "capacity": 1
+      }
+    ],
+    "jobs": [
+      {
+        "id": "flexible_short",
+        "required_cpus": 4,
+        "duration_h": "1",
+        "deadline_h": "1",
+        "allowed_locations": [
+          [
+            "A",
+            "east"
+          ],
+          [
+            "B",
+            "west"
+          ]
+        ]
+      },
+      {
+        "id": "pinned_a",
+        "required_cpus": 4,
+        "duration_h": "2",
+        "deadline_h": "2",
+        "allowed_locations": [
+          [
+            "A",
+            "east"
+          ]
+        ]
+      },
+      {
+        "id": "pinned_a_large",
+        "required_cpus": 8,
+        "duration_h": "1",
+        "deadline_h": "1",
+        "allowed_locations": [
+          [
+            "A",
+            "east"
+          ]
+        ]
+      },
+      {
+        "id": "pinned_b",
+        "required_cpus": 4,
+        "duration_h": "1",
+        "deadline_h": "1",
+        "allowed_locations": [
+          [
+            "B",
+            "west"
+          ]
+        ]
+      },
+      {
+        "id": "pinned_b_large",
+        "required_cpus": 8,
+        "duration_h": "2",
+        "deadline_h": "2",
+        "allowed_locations": [
+          [
+            "B",
+            "west"
+          ]
+        ]
+      },
+      {
+        "id": "flexible_long",
+        "required_cpus": 2,
+        "duration_h": "3",
+        "deadline_h": "3",
+        "allowed_locations": [
+          [
+            "A",
+            "east"
+          ],
+          [
+            "B",
+            "west"
+          ]
+        ]
+      }
+    ]
+  },
+  "input_sha256": "f4b3a598bd10d66706b0800c91ffb751ffe5f01f8b06ab450648b8cca58c71da",
+  "source_commit": "fff7b16adc0cad0626afbbcfa469d4704978d4e8",
+  "optimizer_sha256": "0496b48319128fd29414cacfb641c3cde101c1f702b7271356ad52ced977d77c",
+  "patch_sha256": "d9b9f4c69b7903884490222abc54670f4a22efeb3a2d70dd2ae62affa6bdc7b0",
+  "patched_optimizer_sha256": "021108edbbc558ec5e22661e2623e8fc29e0d8e8c1922d6ff52245fba1c65878",
+  "solver_status": "optimal",
+  "optimality_proven": true,
+  "plan": [
+    {
+      "job_id": "flexible_short",
+      "offering_id": "B/west/small",
+      "cost_usd": "1.00"
+    },
+    {
+      "job_id": "pinned_a",
+      "offering_id": "A/east/small",
+      "cost_usd": "1.40"
+    },
+    {
+      "job_id": "pinned_a_large",
+      "offering_id": "A/east/large",
+      "cost_usd": "1.20"
+    },
+    {
+      "job_id": "pinned_b",
+      "offering_id": "B/west/small",
+      "cost_usd": "1.00"
+    },
+    {
+      "job_id": "pinned_b_large",
+      "offering_id": "B/west/large",
+      "cost_usd": "3.20"
+    },
+    {
+      "job_id": "flexible_long",
+      "offering_id": "A/east/small",
+      "cost_usd": "2.10"
+    }
+  ],
+  "solve_seconds": 0.055969374981941655,
+  "metrics": {
+    "placed": 6,
+    "total_jobs": 6,
+    "placement_rate": 1.0,
+    "complete": true,
+    "cost_usd": "9.90"
+  },
+  "validation": {
+    "valid": true,
+    "objective_match": true
+  },
+  "oracle": {
+    "placed": 6,
+    "cost_usd": "9.90",
+    "matches": true
+  },
+  "status": "passed"
+}

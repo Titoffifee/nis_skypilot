@@ -1,0 +1,14 @@
+$ make demo
+Run: passed; solver: optimal
+Placed: 6/6; cost: 9.90 USD
+Optimality proven by solver: True
+  flexible_short -> B/west/small: 1.00
+  pinned_a -> A/east/small: 1.40
+  pinned_a_large -> A/east/large: 1.20
+  pinned_b -> B/west/small: 1.00
+  pinned_b_large -> B/west/large: 3.20
+  flexible_long -> A/east/small: 2.10
+Constraints: True; objective: True
+Enumeration: True
+Report: nis/evidence/kt2-saved-run.json
+Exit code: 0
